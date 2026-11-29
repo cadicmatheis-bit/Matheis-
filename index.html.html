@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mathéïs – Programmes, nutrition & codes promo</title>
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--text:#16171b;--mute:#6b6d77;--line:#e4e2dc;--acc:#ff5a1f;--acc2:#ffb703;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e0f12;--card:#17181d;--text:#f3f3f5;--mute:#9a9ca6;--line:#262830;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0e0f12;--card:#17181d;--text:#f3f3f5;--mute:#9a9ca6;--line:#262830;color-scheme:dark}
+html{scroll-padding-top:calc(64px + env(safe-area-inset-top,0px));scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:19}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.top div{max-width:880px;margin:0 auto;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.logo{font-weight:900;letter-spacing:.04em}
+.logo span{color:var(--acc)}
+nav{display:flex;gap:14px;font-size:14px;font-weight:600}
+nav a{color:var(--mute);text-decoration:none}
+main{max-width:880px;margin:0 auto;padding:0 18px 40px}
+.hero{text-align:center;padding:44px 0 30px}
+.hero h1{font-size:clamp(28px,7vw,44px);line-height:1.1;margin:0 0 12px}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--acc),var(--acc2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{color:var(--mute);max-width:480px;margin:0 auto 20px}
+h2{font-size:22px;margin:38px 0 14px}
+.btn,button{font:inherit;cursor:pointer;border:0;border-radius:12px;padding:11px 18px;font-weight:700;background:var(--acc);color:#fff;text-decoration:none;display:inline-block;text-align:center}
+.ghost{background:transparent;color:var(--text);border:1px solid var(--line);padding:8px 12px;font-size:13px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;display:flex;flex-direction:column}
+.card h3{margin:0 0 6px;font-size:17px}
+.card p{margin:0 0 14px;color:var(--mute);font-size:14px;flex:1}
+.tag{align-self:flex-start;background:var(--acc2);color:#111;font-size:11px;font-weight:800;border-radius:6px;padding:2px 7px;margin-bottom:8px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:24px;font-weight:800}
+.sub{color:var(--mute);font-size:13px;font-weight:500}
+.codes{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.code{font-family:ui-monospace,Menlo,monospace;font-weight:700;border:1px dashed var(--acc);color:var(--acc);padding:6px 10px;border-radius:8px;display:inline-block}
+.brand a{color:inherit;text-decoration:none;font-weight:700}
+.socials{display:flex;gap:10px;justify-content:center;margin-top:34px;flex-wrap:wrap}
+.socials a{color:var(--text);border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 18px;text-decoration:none;font-weight:600}
+footer{text-align:center;color:var(--mute);font-size:12px;margin-top:26px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.ov[hidden]{display:none}
+.sheet{background:var(--card);width:100%;max-width:480px;border-radius:20px 20px 0 0;padding:20px 18px calc(18px + env(safe-area-inset-bottom,0px));max-height:92%;overflow-y:auto;position:relative}
+@media (min-width:600px){.ov{align-items:center}.sheet{border-radius:20px}}
+.sheet h3{margin:0 0 10px;font-size:20px}
+.x{position:absolute;top:12px;right:12px;background:transparent;color:var(--mute);padding:6px 10px}
+.sum{background:var(--bg);border-radius:12px;padding:12px 14px;margin-bottom:14px}
+.lbl{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:12px 0 8px}
+.pay{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pm{background:var(--bg);color:var(--text);border:2px solid var(--line);padding:14px 8px}
+.pm.on{border-color:var(--acc)}
+.det{margin-top:14px;font-size:14px}
+.det .btn{display:block;margin:12px 0}
+.iban{font-family:ui-monospace,Menlo,monospace;font-weight:700;font-size:15px;word-break:break-all;background:var(--bg);border:1px dashed var(--acc);border-radius:10px;padding:10px 12px;margin:8px 0}
+.note{color:var(--mute);font-size:13px;margin-top:10px}
+</style>
+</head>
+<body>
+<div class="top"><div>
+<span class="logo">MATHÉÏS<span>.</span></span>
+<nav><a href="#offres">Offres</a><a href="#promos">Codes promo</a><a href="#contact">Contact</a></nav>
+</div></div>
+<main>
+<section class="hero">
+<h1>Transforme ton physique avec un <em>plan fait pour toi</em></h1>
+<p>Programmes de musculation, nutrition et suivi mensuel. Choisis ton offre, paie en 1 minute par PayPal ou virement.</p>
+<a class="btn" href="#offres">Voir les offres</a>
+</section>
+
+<h2 id="offres">Mes offres</h2>
+<div class="offers" id="offers">
+<div class="card"><span class="tag">POPULAIRE</span><h3>Programme prise de masse</h3><p>Séances salle 4 jours par semaine, progression sur les mouvements de base, suivi inclus chaque mois.</p><div class="row"><span class="price">13 €<span class="sub"> /mois</span></span><button data-o="0">Commander</button></div></div>
+<div class="card"><h3>Plan nutrition + liste de courses</h3><p>Calories et macros adaptées à ton objectif, repas simples et pas chers, suivi inclus.</p><div class="row"><span class="price">10 €<span class="sub"> /mois</span></span><button data-o="1">Commander</button></div></div>
+<div class="card"><span class="tag">SUR MESURE</span><h3>Programme d’entraînement adapté</h3><p>Construit selon ton niveau, ton objectif, ton temps et ton matériel, avec suivi et ajustements chaque mois.</p><div class="row"><span class="price">22,99 €<span class="sub"> /mois</span></span><button data-o="2">Commander</button></div></div>
+<div class="card"><span class="tag">MEILLEUR PRIX</span><h3>Pack complet adapté</h3><p>Entraînement adapté + nutrition adaptée + liste de courses, suivi mensuel, tarif réduit.</p><div class="row"><span class="price">29,99 €<span class="sub"> /mois</span></span><button data-o="3">Commander</button></div></div>
+<div class="card"><h3>Pack produits + conseils</h3><p>Conseils personnalisés pour ta cure, avec un pack de produits sélectionnés par moi.</p><div class="row"><span class="price">20 €<span class="sub"> /cure + pack produit</span></span><button data-o="4">Commander</button></div></div>
+</div>
+
+<h2 id="promos">Mes codes promo</h2>
+<div class="codes">
+<div class="card"><div class="brand"><a href="https://www.trenzone.fit/en" target="_blank" rel="noopener">Trenzone ↗</a></div><div class="sub" style="margin:2px 0 12px">-10 % sur tout le site</div><div class="row"><span class="code">MATHGM08</span><button class="ghost" data-copy="MATHGM08">Copier</button></div></div>
+<div class="card"><div class="brand"><a href="https://driadashop.to" target="_blank" rel="noopener">Driadashop ↗</a></div><div class="sub" style="margin:2px 0 12px">-10 % sur tout le site</div><div class="row"><span class="code">MATHGM08</span><button class="ghost" data-copy="MATHGM08">Copier</button></div></div>
+</div>
+
+<div class="socials" id="contact">
+<a href="https://www.instagram.com/matheis_._" target="_blank" rel="noopener">Instagram</a>
+<a href="https://www.tiktok.com/@matheisgm" target="_blank" rel="noopener">TikTok</a>
+</div>
+<footer>Certains liens sont affiliés : ils me soutiennent sans coût en plus pour toi.</footer>
+</main>
+
+<div class="ov" id="ov" hidden>
+<div class="sheet" role="dialog" aria-modal="true" aria-label="Commander">
+<button class="x" id="close" aria-label="Fermer">✕</button>
+<h3>Commander</h3>
+<div class="sum" id="sum"></div>
+<div class="lbl">Choisis ton mode de paiement</div>
+<div class="pay">
+<button class="pm" data-m="paypal">PayPal</button>
+<button class="pm" data-m="vir">Virement bancaire</button>
+</div>
+<div class="det" id="det"></div>
+</div>
+</div>
+
+<script>
+var PP="https://www.paypal.me/arktraiding/";
+var IG="https://www.instagram.com/matheis_._";
+var IBAN="FR7628233000010720437154456";
+var IBAN_FMT="FR76 2823 3000 0107 2043 7154 456";
+var OFFERS=[
+{name:"Programme prise de masse",price:13,unit:"/mois",desc:"Séances salle 4 jours par semaine, progression sur les mouvements de base, suivi inclus chaque mois.",tag:"POPULAIRE"},
+{name:"Plan nutrition + liste de courses",price:10,unit:"/mois",desc:"Calories et macros adaptées à ton objectif, repas simples et pas chers, suivi inclus."},
+{name:"Programme d’entraînement adapté",special:true,price:22.99,unit:"/mois",desc:"Construit selon ton niveau, ton objectif, ton temps et ton matériel, avec suivi et ajustements chaque mois.",tag:"SUR MESURE"},
+{name:"Pack complet adapté",special:true,price:29.99,unit:"/mois",desc:"Entraînement adapté + nutrition adaptée + liste de courses, suivi mensuel, tarif réduit.",tag:"MEILLEUR PRIX"},
+{name:"Pack produits + conseils",price:20,unit:"/cure",extra:" + pack produit",desc:"Conseils personnalisés pour ta cure, avec un pack de produits sélectionnés par moi."}
+];
+var cur=null,method=null;
+var $=function(id){return document.getElementById(id)};
+function P(o){return String(o.price).replace(".",",")}
+function fmt(o){return P(o)+" €"+o.unit+(o.extra||"")}
+function render(){
+  var h="";
+  OFFERS.forEach(function(o,i){
+    h+='<div class="card">'+(o.tag?'<span class="tag">'+o.tag+'</span>':'')+
+    '<h3>'+o.name+'</h3><p>'+o.desc+'</p><div class="row"><span class="price">'+P(o)+' €<span class="sub"> '+o.unit+(o.extra||"")+'</span></span>'+
+    '<button data-o="'+i+'">Commander</button></div></div>';
+  });
+  $("offers").innerHTML=h;
+}
+function details(){
+  var d=$("det"),o=OFFERS[cur];
+  if(!method){d.innerHTML="";return}
+  var after=o.special?'<div class="sum" style="margin-top:14px;border:1px solid var(--acc)"><b>Programme spécial : étape obligatoire</b><br><span class="sub">Envoie-moi en DM ta preuve de paiement (capture), avec ton objectif, ton niveau, tes jours dispo et ton matériel. Je construis ton programme à partir de ça.</span><a class="btn" target="_blank" rel="noopener" href="'+IG+'">Envoyer ma preuve en DM</a></div>':'<p class="note">Une fois le paiement fait, envoie-moi une capture en message privé sur <a href="'+IG+'" target="_blank" rel="noopener" style="color:var(--acc)">Instagram</a> pour recevoir ton programme.</p>';
+  if(method==="paypal"){
+    d.innerHTML='<p>Tu seras redirigé vers PayPal avec le montant déjà rempli.</p><a class="btn" target="_blank" rel="noopener" href="'+PP+o.price+'EUR">Payer '+P(o)+' € avec PayPal</a>'+(o.extra?'<p class="note">Le pack produit est à régler en plus : on se met d’accord en message privé.</p>':'')+after;
+  }else{
+    d.innerHTML='<p>Fais un virement de <b>'+P(o)+' €</b> sur cet IBAN :</p><div class="iban">'+IBAN_FMT+'</div><button class="ghost" id="cpi">Copier l’IBAN</button>'+
+    '<p class="note">Motif du virement : ton prénom + nom + « '+o.name+' ».'+(o.extra?' Le pack produit est à régler en plus.':'')+'</p>'+after;
+    $("cpi").onclick=function(){copy(IBAN,this,"Copier l’IBAN")};
+  }
+}
+function open(i){
+  cur=i;method=null;
+  $("sum").innerHTML='<b>'+OFFERS[i].name+'</b><br><span class="sub">'+fmt(OFFERS[i])+'</span>';
+  document.querySelectorAll(".pm").forEach(function(b){b.classList.remove("on")});
+  details();
+  $("ov").hidden=false;document.body.style.overflow="hidden";
+}
+function close(){$("ov").hidden=true;document.body.style.overflow=""}
+function copy(t,b,label){
+  var done=function(){b.textContent="Copié ✓";setTimeout(function(){b.textContent=label},1500)};
+  try{navigator.clipboard.writeText(t).then(done,done)}catch(e){done()}
+}
+$("offers").addEventListener("click",function(e){var b=e.target.closest("[data-o]");if(b)open(+b.getAttribute("data-o"))});
+document.querySelectorAll(".pm").forEach(function(b){b.addEventListener("click",function(){
+  method=b.getAttribute("data-m");
+  document.querySelectorAll(".pm").forEach(function(x){x.classList.toggle("on",x===b)});
+  details();
+})});
+$("close").onclick=close;
+$("ov").addEventListener("click",function(e){if(e.target===$("ov"))close()});
+document.addEventListener("keydown",function(e){if(e.key==="Escape")close()});
+document.querySelectorAll("[data-copy]").forEach(function(b){b.addEventListener("click",function(){copy(b.getAttribute("data-copy"),b,"Copier")})});
+</script>
+</body>
+</html>
